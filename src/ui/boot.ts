@@ -20,7 +20,7 @@ export const initBoot = (onComplete: () => void) => {
   const renderBootScreen = () => {
     bootContainer.innerHTML = `
       <div class="boot-screen">
-        <img src="/assets/boot/boot-wordmark.webp" alt="Windows XP" class="boot-logo" />
+        <img src="/assets/boot/boot-wordmark.webp" alt="Portfolio" class="boot-logo" />
         <div class="loading-bar-container" role="progressbar" aria-label="Loading Windows XP">
           <div class="loading-bar" aria-hidden="true"></div>
         </div>
@@ -45,15 +45,26 @@ export const initBoot = (onComplete: () => void) => {
     bootContainer.style.background = '#00309C'; // XP Login Blue
     bootContainer.style.transition = 'background 0.5s';
 
-    // Split layout: Left (Logo), Right (User)
+    // The cue and account share a responsive grid, keeping the arrow anchored to its target.
     bootContainer.innerHTML = `
       <div class="login-screen">
         <div class="login-left">
-           <img src="/assets/boot/boot-wordmark.webp" alt="Windows XP" class="login-logo" />
-           <div class="login-divider"></div>
+          <div class="login-cue-copy">
+            <h1>Come on in!</h1>
+          </div>
+          <svg class="login-arrow" viewBox="0 0 210 100" fill="none" aria-hidden="true" focusable="false">
+            <g class="login-arrow-wide">
+              <path d="M12 32 C35 70 99 88 113 51 C128 10 77 1 74 31 C71 61 123 50 170 50 L202 50" />
+              <path d="M190 40 L202 50 L190 60" />
+            </g>
+            <g class="login-arrow-compact">
+              <path d="M128 12 C174 12 176 54 134 56 C94 58 83 24 108 26 C142 29 134 70 66 66 C48 65 40 70 40 78 L40 94" />
+              <path d="M30 82 L40 94 L50 82" />
+            </g>
+          </svg>
         </div>
         <div class="login-right">
-          <div class="user-account" role="button" tabindex="0">
+          <button class="user-account" type="button" aria-describedby="login-instruction">
             <div class="user-icon-frame">
               <img src="/assets/user/me.jpg" alt="Brandon Han" class="user-icon" />
             </div>
@@ -61,8 +72,8 @@ export const initBoot = (onComplete: () => void) => {
               <span class="user-name">Brandon Han</span>
               <span class="user-status">Software Engineer</span>
             </div>
-          </div>
-          <p class="login-instruction">Click the profile icon to explore the desktop.</p>
+          </button>
+          <p class="login-instruction" id="login-instruction">Select my profile to explore the desktop.</p>
         </div>
       </div>
       <div class="login-footer">
@@ -105,9 +116,6 @@ export const initBoot = (onComplete: () => void) => {
     };
 
     userBtn.onclick = handleLogin;
-    userBtn.onkeydown = (e) => {
-      if (e.key === 'Enter' || e.key === ' ') handleLogin();
-    };
   };
 
   renderBootScreen();

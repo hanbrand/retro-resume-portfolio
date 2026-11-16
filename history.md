@@ -2,6 +2,24 @@
 
 Patch-note style notes for the major changes made during the Windows XP portfolio migration.
 
+## 2026-11-16
+
+### Responsive Login Invitation
+
+- Replaced the oversized login wordmark with a short invitation and a hand-drawn SVG arrow anchored to the profile layout.
+- Added a downward arrow for narrow screens and compact spacing for short landscape phones, without resize listeners or position calculations.
+- Refined both arrows with straight terminal segments and symmetric heads so the tips remain distinct from the curls; removed the subtitle and kept "Come on in!".
+- Checked resizing from 320px phones through 1440px desktops, both sides of the 760px breakpoint, and a short landscape viewport.
+- Made profile selection a native button with a descriptive instruction and standard keyboard activation.
+- Verified wide, narrow, and short landscape layouts, Space-key entry, and the production build.
+
+### Resume Content Refresh
+
+- Synced skills, three experience entries, two projects, and education with the supplied resume.
+- Added Data Annotation evaluation work, updated Wasabi dates and the CNSI title, and refreshed About Me.
+- Updated project summaries, LinkedIn links, and Google Scholar shortcuts.
+- Replaced the downloadable PDF with an exact copy of the supplied file; normalized the duplicated comma and TypeScript capitalization only in website copy.
+
 ## 2026-10-05
 
 ### Resume Content Refresh

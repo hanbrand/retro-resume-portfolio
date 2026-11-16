@@ -34,7 +34,8 @@ export class StartMenu {
            <div class="start-item"><a href="mailto:brandonh4n@gmail.com">E-mail Brandon</a></div>
            <div class="start-item"><a href="https://www.thehanbrand.dev" target="_blank" rel="noopener">My Website</a></div>
            <div class="start-item"><a href="https://github.com/hanbrand" target="_blank" rel="noopener">GitHub</a></div>
-           <div class="start-item"><a href="https://www.linkedin.com/in/brandonh4n" target="_blank" rel="noopener">LinkedIn</a></div>
+           <div class="start-item"><a href="https://www.linkedin.com/in/brandon-han-63b061239/" target="_blank" rel="noopener">LinkedIn</a></div>
+           <div class="start-item"><a href="https://scholar.google.com/citations?user=fo3SOAYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></div>
            <div class="separator"></div>
            <div class="start-item"><a href="/assets/resume/Brandon-Han-Resume-2026.pdf" target="_blank" rel="noopener">Open Resume PDF</a></div>
            <div class="start-item"><a href="/assets/resume/Brandon-Han-Resume-2026.pdf" download="Brandon-Han-Resume-2026.pdf">Download Resume</a></div>

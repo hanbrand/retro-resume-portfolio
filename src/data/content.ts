@@ -148,8 +148,8 @@ export const apps: Record<string, AppData> = {
         </div>
         <hr/>
         <p>
-          I really enjoy taking chaotic data&mdash;like support tickets or stock market feeds&mdash;and building the pipelines that make it actually useful for a human or a model to act on.
-          My work spans AI support triage, automated research systems, LLM evaluation, and accessible web tools, with a focus on the backend services and workflows that make them useful.
+          I enjoy turning complex workflows into useful tools, from AI support triage to automated research systems.
+          At Data Annotation, I develop reproducible AI agent evaluations across coding and scientific tasks, build evaluation datasets and scoring criteria, and analyze execution traces to understand agent failures. My work also spans backend development, LLM evaluation, and accessible web tools.
         </p>
         <p style="font-size: 12px; color: #555;">
           Tip: double-click <strong>My Resume</strong> for the full story, or open
@@ -171,8 +171,9 @@ export const apps: Record<string, AppData> = {
           <p class="resume-contact">
             <a href="https://www.thehanbrand.dev" target="_blank" rel="noopener">thehanbrand.dev</a>
             &nbsp;&middot;&nbsp; <a href="mailto:brandonh4n@gmail.com">brandonh4n@gmail.com</a>
-            &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/brandonh4n" target="_blank" rel="noopener">LinkedIn</a>
+            &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/brandon-han-63b061239/" target="_blank" rel="noopener">LinkedIn</a>
             &nbsp;&middot;&nbsp; <a href="https://github.com/hanbrand" target="_blank" rel="noopener">GitHub</a>
+            &nbsp;&middot;&nbsp; <a href="https://scholar.google.com/citations?user=fo3SOAYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
           </p>
         </div>
 
@@ -181,16 +182,25 @@ export const apps: Record<string, AppData> = {
           <ul class="skills">
             <li><strong>Programming Languages:</strong> Python, Java, C++, C, JavaScript, TypeScript, SQL, Go</li>
             <li><strong>Backend / Databases:</strong> FastAPI, Flask, Node.js, PostgreSQL, MySQL, MongoDB, REST APIs</li>
-            <li><strong>AI / Data / ML:</strong> Computer Vision, OpenAI APIs, PyTorch, TensorFlow, Hugging Face, scikit-learn, Pandas, NumPy</li>
-            <li><strong>Cloud &amp; DevOps:</strong> AWS (S3, ECS, Fargate, ECR, EC2, Bedrock, Textract), Docker, Git, CI/CD, React</li>
+            <li><strong>Agentic:</strong> Codex, Claude Code, Gemini, Cursor, OpenCode, Hermes Agent, OpenClaw, OpenAI APIs</li>
+            <li><strong>Cloud &amp; DevOps:</strong> AWS (S3, ECS, ECR, EC2, Textract), Docker, Git, CI/CD, React</li>
           </ul>
         </div>
 
         <div class="resume-section">
           <h3>Experience</h3>
           <div class="job">
+            <h4>Data Annotation <span class="loc">Remote</span></h4>
+            <p class="meta">AI Engineer and Evaluator &middot; August 2026 &ndash; Present</p>
+            <ul>
+              <li>Developed reproducible AI agent evaluations across coding and scientific tasks to assess multi-step reasoning, tool use, and accuracy throughout complex workflows</li>
+              <li>Built evaluation datasets, automated tests, and scoring criteria to measure agent performance and reproduce failures in generated code, calculations, and planning</li>
+              <li>Performed root cause analysis of agent failures using execution traces and agent trajectories to isolate reasoning errors</li>
+            </ul>
+          </div>
+          <div class="job">
             <h4>Wasabi Cloud Technologies <span class="loc">Boston, MA</span></h4>
-            <p class="meta">AI Engineering Intern &middot; June 2025 &ndash; August 2025</p>
+            <p class="meta">AI Engineering Intern &middot; June 2025 &ndash; September 2025</p>
             <ul>
               <li>Engineered an automated support-triage tool via FastAPI, leveraging RAG architecture and OpenAI APIs to retrieve relevant case information and generate structured diagnostic reports, reducing weekly triage meeting times by 33%</li>
               <li>Processed support tickets and internal documents using Pandas to construct labeled datasets for downstream LLM fine-tuning</li>
@@ -198,7 +208,7 @@ export const apps: Record<string, AppData> = {
           </div>
           <div class="job">
             <h4>California NanoSystems Institute <span class="loc">Los Angeles, CA</span></h4>
-            <p class="meta">Research Operations Manager &amp; Lead Automation Engineer &middot; January 2019 &ndash; December 2023</p>
+            <p class="meta">Lead Automation Engineer &middot; January 2019 &ndash; December 2023</p>
             <ul>
               <li>Integrated robotic handling using computer vision and low-latency C++ hardware interfaces to support automated experiment workflows for over 200+ research customers via modular workflows and pipelines that involve automated liquid handling, microscopes, and temperature-sensitive storage</li>
               <li>Deployed PyTorch and TensorFlow inference on GPU-backed Docker containers that analyzed approximately 1,500 images at full resolution per run in 20 minutes</li>
@@ -226,14 +236,6 @@ export const apps: Record<string, AppData> = {
               <li>Implemented read-aloud functionality with the Web Speech API and keyboard shortcuts/hot-keys through the Chrome Commands API to support an accessible browsing experience</li>
             </ul>
           </div>
-          <div class="job">
-            <h4>Stock Sentiment Tracker <span class="loc">Los Angeles, CA</span></h4>
-            <p class="meta">Software Engineer &middot; November 2025</p>
-            <ul>
-              <li>Fine-tuned FinBERT via Hugging Face, adapting it for informal finance text using Twitter-RoBERTa and training on social-market language filled with emojis and other modern terms</li>
-              <li>Built Flask endpoints to serve sentiment predictions and used SHAP to identify which words influenced model outputs</li>
-            </ul>
-          </div>
         </div>
 
         <div class="resume-section">
@@ -241,7 +243,6 @@ export const apps: Record<string, AppData> = {
           <div class="job">
             <h4>University of Southern California <span class="loc">Los Angeles, CA</span></h4>
             <p class="meta">Master of Science, Computer Science &middot; January 2024 &ndash; May 2026</p>
-            <p class="muted">Coursework: Advanced Databases, Algorithms, Machine Learning, Deep Learning &amp; Optimization, Web Technologies</p>
           </div>
           <div class="job">
             <h4>University of California, Los Angeles <span class="loc">Los Angeles, CA</span></h4>
@@ -266,20 +267,14 @@ export const apps: Record<string, AppData> = {
           <div class="project-card">
             <div class="project-icon">&#128218;</div>
             <h4>Bias-Induced News Gen</h4>
-            <p>LLM bias evaluation pipeline across multiple architectures. 14k articles &rarr; 1,700 scored test cases.</p>
-            <p class="tech">PyTorch &middot; Hugging Face &middot; BERT</p>
-          </div>
-          <div class="project-card">
-            <div class="project-icon">&#128200;</div>
-            <h4>Stock Sentiment Tracker</h4>
-            <p>FinBERT fine-tuned on relabeled StockEmotions. +57% accuracy on informal finance text, with SHAP explainability.</p>
-            <p class="tech">Python &middot; Flask &middot; SHAP</p>
+            <p>Reproducible evaluation pipeline measuring how politically skewed fine-tuning data affects news generated by multiple LLMs.</p>
+            <p class="tech">PyTorch &middot; Hugging Face &middot; AWS EC2</p>
           </div>
           <div class="project-card">
             <div class="project-icon">&#128187;</div>
-            <h4>Weenix OS Kernel</h4>
-            <p>32-bit kernel built on QEMU: threads, scheduler, context switching, physical memory.</p>
-            <p class="tech">C &middot; x86 ASM &middot; QEMU</p>
+            <h4>Accessibility-Focused AI Chrome Extension</h4>
+            <p>Page summaries, page-grounded questions, read-aloud support, and keyboard shortcuts for accessible browsing.</p>
+            <p class="tech">React &middot; Node.js &middot; Web Speech API</p>
           </div>
           <div class="project-card">
             <div class="project-icon">&#128421;</div>
@@ -348,8 +343,9 @@ export const apps: Record<string, AppData> = {
         <ul class="contact-list">
           <li><strong>Email:</strong> <a href="mailto:brandonh4n@gmail.com">brandonh4n@gmail.com</a></li>
           <li><strong>Website:</strong> <a href="https://www.thehanbrand.dev" target="_blank" rel="noopener">thehanbrand.dev</a></li>
-          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/brandonh4n" target="_blank" rel="noopener">linkedin.com/in/brandonh4n</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/brandon-han-63b061239/" target="_blank" rel="noopener">linkedin.com/in/brandon-han-63b061239/</a></li>
           <li><strong>GitHub:</strong> <a href="https://github.com/hanbrand" target="_blank" rel="noopener">github.com/hanbrand</a></li>
+          <li><strong>Google Scholar:</strong> <a href="https://scholar.google.com/citations?user=fo3SOAYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Research profile</a></li>
         </ul>
         <hr/>
         <form class="contact-form" data-contact-form>
